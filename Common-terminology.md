@@ -1,7 +1,7 @@
 ### Common terminology 
- ASR – Automatic Speech Recognition
- SD – Speaker Dependent
-SI – Speaker Independent
+    ASR – Automatic Speech Recognition
+    SD – Speaker Dependent
+    SI – Speaker Independent
 KWS - Keywords Spotting
 LVCSR – Large Vocabulary Continuous Speech Recognition 
 GID – Gender Identification
