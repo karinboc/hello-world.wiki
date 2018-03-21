@@ -4,10 +4,15 @@
 qstat -u "*" –f
 so we can see all users job's status (-u) full output (-f)
 
-usage: qstat [options]
+## usage: qstat [options]
+
         [-cb]                             view additional binding specific parameters
+
         [-ext]                            view additional attributes
-        [-explain a|c|A|E]                show reason for c(onfiguration ambiguous), a(larm), suspend A(larm), E(rror) state
+
+        [-explain a|c|A|E]                show reason for c(onfiguration ambiguous), a(larm), suspend A(larm), E(rror) 
+
+## state
         [-f]                              full output
         [-F [resource_attributes]]        full output and show (selected) resources of queue(s)
         [-g {c}]                          display cluster queue summary
