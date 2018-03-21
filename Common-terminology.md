@@ -1,5 +1,5 @@
 ### Common terminology 
-ASR – Automatic Speech Recognition 
+ASR – Automatic Speech Recognition
 SD – Speaker Dependent
 SI – Speaker Independent
 KWS - Keywords Spotting
