@@ -1,4 +1,4 @@
-##  Common terminology 
+### Common terminology 
 ASR – Automatic Speech Recognition 
 SD – Speaker Dependent
 SI – Speaker Independent
