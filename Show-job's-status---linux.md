@@ -33,15 +33,3 @@ so we can see all users job's status (-u) full output (-f)
         [-pri]                            display job priority information
         [-xml]                            display the information in XML-Format
 
-pe_list                  pe[,pe,...]
-job_identifier_list      [job_id|job_name|pattern]{, [job_id|job_name|pattern]}
-resource_list            resource[=value][,resource[=value],...]
-user_list                user|@group[,user|@group],...]
-resource_attributes      resource,resource,...
-wc_cqueue                wildcard expression matching a cluster queue
-wc_host                  wildcard expression matching a host
-wc_hostgroup             wildcard expression matching a hostgroup
-wc_qinstance             wc_cqueue@wc_host
-wc_qdomain               wc_cqueue@wc_hostgroup
-wc_queue                 wc_cqueue|wc_qdomain|wc_qinstance
-wc_queue_list            wc_queue[,wc_queue,...]
