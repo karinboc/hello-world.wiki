@@ -40,21 +40,3 @@
  	Decoding result is a lattice of words
  	Extracting the most probable sentence from it is done with a specific lm-scale factor
 	Usually we do this for several different numbers (e.g. 5-25), and check which one gives the best result on a small separate set of audio samples. We then apply the winning factor on subsequent tests
-## Common terms  	
-        ASR – Automatic Speech Recognition 
- 	SD – Speaker Dependent
- 	SI – Speaker Independent
- 	KWS - Keywords Spotting
- 	LVCSR – Large Vocabulary Continuous Speech Recognition 
- 	GID – Gender Identification
- 	AID – Age Identification
- 	SID – Speaker Identification
- 	SV – Speaker Verification
- 	SH – Speaker Hunting
- 	Voice Analytics
- 	IVR – Interactive Voice Recognition
- 	G2P – Graphemes to Phonemes
- 	GMM – Gaussian Mixture Models
- 	HMM – Hidden Markov Models
- 	DNN – Deep Neural Network
- 	segment = utterance
