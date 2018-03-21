@@ -2,6 +2,7 @@
 
 ### We usually use:
 qstat -u "*" –f
+
 so we can see all users job's status (-u) full output (-f)
 
 ## usage: qstat [options]
