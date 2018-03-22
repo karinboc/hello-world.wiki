@@ -1,10 +1,13 @@
 # **ACLP common commands:**
 
 ### Merge two files to one (line by line):  
-paste full_text_BW sort_uniq_full_text > full_text_org_BW
+paste file1 file2 > mergeFiles
  
 ### Find which lines are part of file1 and aren't part of file2:
  comm -23 sort_text sort_lexicon > diff_text_lexicon
+
+### Create a list off all phonemes and their frequencies:
+grep -o . words_list_filt_BW | sort | uniq -c > phon_list  
  
 ### awk How to remove lines from the text file containing specific chars:
   awk ' !/-/,!/+/ ' diff_text_lexicon > diff_text_lexicon_real_words
@@ -19,9 +22,6 @@ awk '{for (i=2; i<=NF; i++) print $i}' text_org_tr_dev | sort -u > words_tr_dev
 ### with frequency:
 awk '{for (i=2; i<=NF; i++) print $i}' text_org_tr_dev | sort | uniq -c > words_tr_dev_count
 
-### Copy file1 to file 2 line per line (make 1 column from file 1 and second column from file2)
-Paste words_tr_dev words_tr_dev.BW > full_words_tr_dev
-
 ### Get OOV words:
 awk "BEGIN { while ((getline < \"lev_BW.dict\")>0) lex[\$1] = 1} { if (! (\$2 in lex)) print \$0 }" full_words_tr_dev > full_words_tr_dev_oov
 
@@ -33,7 +33,3 @@ gawk '$1~/[a-zA-Z0-9]/{next}{print}' full_words_tr_dev_oov_filt > full_words_tr_
 
 ### If a word is not part of the lexicon (dict) move it to temp
 awk "BEGIN { while ((getline < \"old_Final_LDC2007S01_02_LDC2006S29_RATS17_V3.dict.mapped\")>0) lex[\$1] = 1} { if (! (\$1 in lex)) print \$0 }" full_words_tr_dev_oov_filt2 > temp
-
-### Create a list off all phonemes and their frequencies:
-grep -o . words_list_filt_BW | sort | uniq -c > phon_list  
-
