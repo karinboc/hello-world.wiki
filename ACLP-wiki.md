@@ -10,3 +10,6 @@ Linux:
 
 [Common commands ](https://github.com/karinboc/hello-world/wiki/Common-commands)
 
+KALDI:
+
+[KALDI basics](https://github.com/karinboc/hello-world/wiki/KALDI-basics)
